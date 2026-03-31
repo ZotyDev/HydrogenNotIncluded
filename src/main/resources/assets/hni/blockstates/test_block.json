@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "hni:block/test_block" }
+  }
+}

@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+run/
+out/
+mcmodsrepo/
+src/generated/
+
+# IDE
+.idea/
+.eclipse/
+*.iml
+*.classpath
+*.project
+.settings/
+.direnv/
+
+# Forge
+forge-*.zip

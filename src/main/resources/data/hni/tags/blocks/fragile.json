@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:ice",
+    "#forge:glass",
+    "#forge:glass_panes",
+    "minecraft:glass",
+    "minecraft:glass_pane"
+  ]
+}
